@@ -1,9 +1,10 @@
+/* eslint-disable no-unused-vars */
 import React, { useContext, useState } from 'react'
 import { Link, useLoaderData } from 'react-router-dom'
 
 
 function Banner({books}) {
-  const [AllBooks,setAllBooks] = useState(books);
+  const [AllBooks, setAllBooks] = useState(books);
   const isMobile = window.innerWidth <= 768;
   const style = {
     width: isMobile ? '100%' : '500px',

@@ -27,12 +27,9 @@ const Dashboard = () => {
 
   const fetchDashboardData = async () => {
     try {
-      const response = await axios.get(
-        "https://b9a12-server-side-khalid586.vercel.app/dashboard",
-        {
-          params: { email: user.email },
-        }
-      );
+      const response = await axios.get("http://localhost:5000/dashboard", {
+        params: { email: user.email },
+      });
       setStats(response.data.stats);
       setRecentOrders(response.data.recentOrders || []);
     } catch (error) {
@@ -533,9 +530,7 @@ const Dashboard = () => {
           <h1 className="text-3xl font-bold text-gray-800 mb-2">
             Welcome back, {user.displayName}!
           </h1>
-          <p className="text-gray-600">
-            hi-
-                      </p>
+          <p className="text-gray-600">hi-</p>
         </div>
 
         {currUser.role === "admin"

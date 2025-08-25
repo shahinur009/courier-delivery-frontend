@@ -160,8 +160,8 @@ function Navbar() {
               alt="Truck Icon"
               className="w-6 h-6 animate-bounce-slow"
             />
-            <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent font-extrabold">
-              Deliver
+            <span className="bg-gradient-to-r from-gray-500 to-yellow-500 bg-clip-text text-transparent font-extrabold">
+              Parcel Deliver
             </span>
           </p>
         </Link>
@@ -228,7 +228,7 @@ function Navbar() {
                 </ul>
               </div>
             ) : (
-              <Link to="/login" className="btn">
+              <Link to="/login" className="btn bg-blue-800 hover:bg-black text-white py-4 px-8 text-sm">
                 Login
               </Link>
             )}

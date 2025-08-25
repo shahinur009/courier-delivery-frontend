@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 function Footer() {
   return (
-    <footer className="footer p-10 bg-neutral text-neutral-content mt-8">
+    <footer className="footer p-10 bg-neutral text-neutral-content mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mx-auto container justify-center items-center">
       <nav>
         <h6 className="footer-title">Services</h6> 
         <Link to = '' className="link link-hover">Branding     </Link>

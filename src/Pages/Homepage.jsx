@@ -19,17 +19,17 @@ function Homepage() {
       <Title title="Deliver | Home"></Title>
       <div className="min-h-screen bg-gradient-to-br from-gray-100 to-gray-200">
         {/* Hero Section */}
-        <header className="text-center py-10 bg-gradient-to-r from-blue-500 to-purple-700 text-white shadow-lg relative">
+        <header className="text-center py-10 bg-gradient-to-r from-blue-50 to-purple-50 text-black shadow-lg relative">
           <div className="container mx-auto px-4">
             <h1 className="text-6xl font-extrabold animate-fade-in-down">
-              Deliver
+              Parcel Deliver
             </h1>
             <p className="text-2xl mt-4 animate-fade-in-up">
               Welcome to the Future of Parcel Delivery
             </p>
             <div className="mt-6 animate-scale-in-center">
               <img
-                src="https://i.ibb.co/MstwFy4/pikaso-texttoimage-cartoon-delivery-man.jpg"
+                src="../../public/Banner.jpg"
                 alt="Delivery Person"
                 className="mx-auto w-64 h-auto rounded-full border-4 border-white shadow-lg"
               />
@@ -46,7 +46,7 @@ function Homepage() {
             {(role === 'null' || role === 'user') && (
               <Link
               to="/place_order"
-              className="mt-6 inline-block px-6 py-3 text-white font-bold rounded-lg shadow-md bg-gradient-to-r from-green-400 via-green-500 to-green-600 bg-[length:200%_auto] animate-wave transition duration-300"
+              className="mt-6 inline-block px-6 py-3 text-white font-bold rounded-lg shadow-md bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-[length:200%_auto] animate-wave transition duration-300"
               >
                 Place an order
               </Link>  
@@ -101,7 +101,7 @@ function Homepage() {
         </section>
 
         {/* How It Works Section */}
-        <section className="py-16 bg-gray-200">
+        <section className="py-16 bg-blue-100">
           <div className="max-w-6xl mx-auto px-4 text-center">
             <h2 className="text-4xl font-bold mb-12 text-gray-800">
               How It Works
@@ -167,8 +167,8 @@ function Homepage() {
                     </div>
                   </div>
                   <p className="text-gray-600">
-                    "Deliver has completely changed how I send and receive
-                    parcels. Highly recommended!"
+                    Deliver has completely changed how I send and receive
+                    parcels. Highly recommended!
                   </p>
                 </div>
               ))}
@@ -178,13 +178,13 @@ function Homepage() {
 
         {/* Call to Action */}
         {(role === 'null' || role === 'user') && (
-        <section className="py-10 bg-gradient-to-r from-green-400 to-blue-400 text-white text-center">
+        <section className="py-10 bg-gradient-to-r from-blue-50 to-purple-50 text-black text-center">
           <h2 className="text-3xl font-bold mb-6">
             Ready to Deliver Smarter?
           </h2>
               <Link
               to="/place_order"
-              className="mt-6 inline-block px-6 py-3 text-white font-bold rounded-lg shadow-md bg-gradient-to-r from-green-400 via-green-500 to-green-600 bg-[length:200%_auto] animate-wave transition duration-300"
+              className="mt-6 inline-block px-6 py-3 text-white font-bold rounded-lg shadow-md bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-[length:200%_auto] animate-wave transition duration-300"
               >
                 Place an order
               </Link>  
